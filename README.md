@@ -18,7 +18,10 @@ IT 製品のサポート終了日と、クラウド・SaaS の障害情報をま
 
 ## MCP サーバー
 
-AI アシスタントから、サポート終了日・CVE・障害情報を検索できます。設定の方法は [it-navi-mcp](https://github.com/it-navi-jp/it-navi-mcp) に記載しています。
+AI アシスタントから、サポート終了日・CVE・障害情報を検索できます。設定の方法は、次のリポジトリに記載しています。
+
+- [it-navi-mcp](https://github.com/it-navi-jp/it-navi-mcp): 障害情報（無料）
+- [it-navi-eol-mcp](https://github.com/it-navi-jp/it-navi-eol-mcp): サポート終了日と CVE（PRO・組織）
 
 ## お問い合わせ
 
@@ -26,4 +29,4 @@ AI アシスタントから、サポート終了日・CVE・障害情報を検�
 
 ---
 
-**English**: it-navi is an independently run Japanese site covering IT product end-of-life dates and cloud/SaaS incident status. A read-only [MCP server](https://github.com/it-navi-jp/it-navi-mcp) is also available.
+**English**: it-navi is an independently run Japanese site covering IT product end-of-life dates and cloud/SaaS incident status. Read-only MCP servers are also available for [incident status](https://github.com/it-navi-jp/it-navi-mcp) and [end-of-life dates](https://github.com/it-navi-jp/it-navi-eol-mcp).
