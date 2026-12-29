@@ -5,8 +5,8 @@ IT 製品のサポート終了日と、クラウド・SaaS の障害情報をま
 | サイト | 内容 |
 |---|---|
 | [it-navi](https://it-navi.com/) | OS・クラウド・SaaS・AI などのサポート終了、仕様変更、新しいサービスを、日付順に解説しています |
-| [EOL Manager](https://eolmanager.it-navi.com/) | OS・言語・データベース・ミドルウェアなどのサポート終了日（EOL）を検索できるデータベースです |
-| [Status Board](https://status.it-navi.com/) | クラウドと SaaS の障害・復旧の状況を、1つの画面で確認できます |
+| [EOLチェッカー](https://eolmanager.it-navi.com/) | OS・言語・データベース・ミドルウェアなどのサポート終了日（EOL）を検索できるデータベースです |
+| [SaaS障害速報](https://status.it-navi.com/) | クラウドと SaaS の障害・復旧の状況を、1つの画面で確認できます |
 
 閲覧に会員登録は不要です。
 
