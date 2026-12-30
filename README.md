@@ -20,7 +20,7 @@ IT 製品のサポート終了日と、クラウド・SaaS の障害情報をま
 
 AI アシスタントから、サポート終了日・CVE・障害情報を検索できます。設定の方法は、次のリポジトリに記載しています。
 
-- [it-navi-mcp](https://github.com/it-navi-jp/it-navi-mcp): 障害情報（無料）
+- [it-navi-mcp](https://github.com/it-navi-jp/it-navi-mcp): 障害情報（会員登録だけで、1日5回まで無料）
 - [it-navi-eol-mcp](https://github.com/it-navi-jp/it-navi-eol-mcp): サポート終了日と CVE（PRO・組織）
 
 ## お問い合わせ
